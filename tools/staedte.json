@@ -243,9 +243,9 @@
       "Rue de la Porte-Neuve"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register (Geschäftsberichte, Fondsinventare; tools/register_abgleich.py): 10 (FIR, Patrimonium AST, ERRES, AXA REF, UBS Foncipars, Helvetica HSC/Manor PPE); 08.11.26: Rue de Lausanne 49 über gemeinsame Parzelle 1293 (UBS Foncipars); Rest: online.vs.ch Rechercher un propriétaire foncier (Login, 10/Tag) oder Registre foncier de Sion, RF-Sion@admin.vs.ch",
-    "offen": "266"
+    "letzter_lauf": "2026-11-29",
+    "eigentuemer_quelle": "Eigentümer-Register (Geschäftsberichte, Fondsinventare; tools/register_abgleich.py): 10 (FIR, Patrimonium AST, ERRES, AXA REF, UBS Foncipars, Helvetica HSC/Manor PPE); 08.11.26: Rue de Lausanne 49 über gemeinsame Parzelle 1293 (UBS Foncipars); 29.11.26: Rue du Grand-Pont 12 Hôtel de Ville = Bourgeoisie de Sion (vs.ch, Programm Journées du patrimoine 2018); Rest: online.vs.ch Rechercher un propriétaire foncier (Login, 10/Tag) oder Registre foncier de Sion, RF-Sion@admin.vs.ch",
+    "offen": "264"
   },
   {
     "kanton": "GR",
