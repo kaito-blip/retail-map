@@ -279,8 +279,8 @@
       "Oberstadt"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 05.11.26 (Geschäftsberichte, Fondsinventare, OGD; tools/register_abgleich.py): 5; 08.11.26: Register-Abgleich 0 neu; Rest nur auf Anfrage beim Kantonalen Grundbuchamt SH (Mail-Entwurf SH_Schaffhausen_Anleitung.txt)",
+    "letzter_lauf": "2026-12-01",
+    "eigentuemer_quelle": "Eigentümer-Register 05.11.26 (Geschäftsberichte, Fondsinventare, OGD; tools/register_abgleich.py): 5; 08.11.26: Register-Abgleich 0 neu; Rest nur auf Anfrage beim Kantonalen Grundbuchamt SH (Mail-Entwurf SH_Schaffhausen_Anleitung.txt); 01.12.26: Register-Abgleich 0 neu, Webrecherche ohne Treffer, Anfrageliste neu nach Parzellen (tools/anfragen/SH_Schaffhausen.csv, Downloads gesperrt)",
     "offen": "221"
   },
   {
