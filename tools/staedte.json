@@ -317,9 +317,9 @@
       "Wasserturmplatz"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 05.11.26 (SBB OGD, Warteck HJB 2026, AXA REF, UBS AST 4): 8; Rest: Eigentumsauskunft BL eigentumsauskunft.geo.bl.ch/<EGRID> (Captcha, Kaito einzeln) oder Grundbuchamt BL Arlesheim grundbuchamt@bl.ch",
-    "offen": "141"
+    "letzter_lauf": "2026-12-03",
+    "eigentuemer_quelle": "Eigentümer-Register (SBB OGD, Warteck HJB 2026, AXA REF, UBS AST 4, Amtsblatt-Handänderungen BL 2026): 13; Landratsvorlage 2025/381 (Kantonsgericht): 1; Rest: Eigentumsauskunft BL eigentumsauskunft.geo.bl.ch/<EGRID> (Captcha, Kaito einzeln) oder Grundbuchamt BL Arlesheim grundbuchamt@bl.ch",
+    "offen": "135"
   },
   {
     "kanton": "SZ",
