@@ -334,9 +334,9 @@
       "Postplatz"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register (tools/register_abgleich.py): 2 (UBS AST 4, Strehlgasse 11/13); Rest offen, Anfrageliste SZ_Schwyz.csv (WebGIS SZ mit Captcha oder Notariat und Grundbuchamt Schwyz)",
-    "offen": "111"
+    "letzter_lauf": "2026-12-04",
+    "eigentuemer_quelle": "Eigentümer-Register (tools/register_abgleich.py): UBS AST 4 (Strehlgasse 11/13), Amtsblatt-Handänderungen (Postplatz 6 Casavero, Strehlgasse 8 Allianz Suisse AST), Baupublikation (Schmiedgasse 18/20 Baloise-Vorsorgestiftung); Kanton Schwyz Objektdokumentation 2018 (Rathaus Hauptplatz 1); Rest offen, Anfrageliste SZ_Schwyz.csv (WebGIS SZ mit Captcha oder Notariat und Grundbuchamt Schwyz)",
+    "offen": "106"
   },
   {
     "kanton": "UR",
