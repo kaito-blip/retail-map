@@ -368,9 +368,9 @@
       "Poststrasse"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Grundbuchamt Obwalden (Anfrage per Mail, Entwurf OW_Sarnen_Anleitung.txt); Register ohne Treffer",
-    "offen": "155"
+    "letzter_lauf": "2026-12-06",
+    "eigentuemer_quelle": "Grundbuchamt Obwalden (Anfrage per Mail, Entwurf tools/anfragen/OW_Sarnen_Anleitung.txt); Amtsblatt OW Handänderungen (amtsblattportal.ch BA-OW35, nur 6 Monate online); Kantonsratsbericht Rathaus 2006",
+    "offen": "153"
   },
   {
     "kanton": "NW",
