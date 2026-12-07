@@ -1,0 +1,48 @@
+Stans (NW), Stand 07.12.2026
+============================
+
+Liste: NW_Stans_offen_2026-12-07.csv (143 Adressen auf 120 Parzellen ohne Eigentümer).
+Priorität 1 = Dorfplatz, Marktgasse, Bahnhofplatz und alle Adressen mit Mieter (27),
+2 = übrige Knirigasse, Bahnhofstrasse und Engelbergstrasse in Stans (97),
+3 = obere Engelbergstrasse, amtlich Gemeinde Oberdorf NW (19).
+Sie ersetzt NW_Stans.csv vom 08.11.2026 (dort steht noch Knirigasse 19a, inzwischen erfasst).
+Die Spalte Eigentuemer ist leer. Tragen Sie dort die Antwort des Amts ein und legen Sie die Datei
+in ~/Downloads/Retail Map Anfragen/Antworten/ ab. Der nächste Lauf trägt sie dann ein.
+
+Weg: Nidwalden hat keine öffentliche Online-Eigentümerabfrage, gis-daten.ch zeigt keine Eigentümer.
+Laut Amtsseite stellt die Abteilung Grundbuch Grundbuchauszüge und Eigentümerlisten aus.
+
+Grundbuchamt und Notariat, Abteilung Grundbuch, Bahnhofplatz 3, Postfach 1241, 6371 Stans
+Tel. +41 41 618 72 74, Mo bis Fr 08.00 bis 12.00 und 14.00 bis 17.00 Uhr
+Am 07.12.2026 auf https://www.nw.ch/grundbuch erneut verifiziert. Eine E-Mail-Adresse ist weiterhin
+nicht publiziert. Es gibt nur das Kontaktformular https://www.nw.ch/kontakt/amt/2491, das nur PDF-,
+PNG- und JPEG-Anhänge annimmt (max. 10 MB). Vorschlag: anrufen und nach einer E-Mail-Adresse fragen,
+oder die CSV als PDF exportieren und über das Formular schicken, oder per Post.
+
+Ergänzende Quelle: Das Grundbuchamt publiziert Eigentumsübertragungen (Art. 970a ZGB) im Amtsblatt
+(amtsblattportal.ch, Rubrik BA-NW35, eine Meldung pro Gemeinde). Online sind nur etwa drei Monate.
+Am 07.12.2026 standen dort 47 Meldungen. Für die Liste ergab sich nur Knirigasse 19a, und die ist erfasst.
+
+Mailentwurf (nicht versendet)
+-----------------------------
+An: Grundbuchamt Nidwalden (Kontaktformular oder E-Mail-Adresse nach telefonischer Rückfrage)
+Betreff: Eigentümerauskunft für 120 Grundstücke in Stans und Oberdorf
+
+Sehr geehrte Damen und Herren
+
+Wir analysieren die Geschäftslagen im Ortskern von Stans (Dorfplatz, Marktgasse, Knirigasse,
+Bahnhofplatz, Bahnhofstrasse, Engelbergstrasse) im Hinblick auf die Vermittlung von Ladenflächen.
+Gestützt auf Art. 970 Abs. 2 ZGB bitten wir Sie um Auskunft, wer als Eigentümerin oder Eigentümer
+der Grundstücke in der beiliegenden Liste eingetragen ist (120 Grundstücke mit Grundstücknummer und
+E-GRID, davon einige an der Engelbergstrasse in der Gemeinde Oberdorf). Der Name der Eigentümerschaft genügt.
+
+Falls für diese Auskunft Gebühren anfallen, teilen Sie uns die Kosten bitte vorab mit.
+Gerne können Sie die Auskunft auch auf die Grundstücke mit Priorität 1 beschränken.
+
+Freundliche Grüsse
+
+Kaito Weingart
+KWI Capital AG
+kaito@kwicapital.ch
+
+Beilage: NW_Stans_offen_2026-12-07.csv (bzw. als PDF)
