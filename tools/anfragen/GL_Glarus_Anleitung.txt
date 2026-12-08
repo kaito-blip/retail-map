@@ -1,0 +1,45 @@
+Glarus (GL), Stand 08.12.2026
+=============================
+
+Liste: GL_Glarus_offen_2026-12-08.csv (100 Adressen auf 93 Parzellen ohne Eigentümer).
+Priorität 1 = Haupt-, Bahnhofstrasse, Rathaus- und Zaunplatz mit Mieter (18),
+2 = übrige Adressen mit Mieter sowie Bahnhofstrasse und Rathausplatz (20), 3 = Rest (62).
+Spalte Eigentuemer ist leer zum Eintragen; die fertige Liste in
+~/Downloads/Retail Map Anfragen/Antworten/ legen, der nächste Lauf liest sie ein.
+Hinweis: Der Nachtlauf hat keinen Zugriff auf ~/Downloads. Bitte Liste und Anleitung bei Bedarf
+nach ~/Downloads/Retail Map Anfragen/ kopieren. Sie ersetzen GL_Glarus.csv vom 08.11.2026
+(gleicher Inhalt, jetzt mit Priorität und Bemerkungen).
+
+Weg: Glarus hat keine öffentliche Online-Eigentümerabfrage (map.geo.gl.ch ohne Eigentümer-Layer).
+Auskunft gibt das Grundbuchamt schriftlich, telefonisch, per E-Mail oder über my gl.ch.
+Das Amtsblatt GL (amtsblatt.gl.ch) führt unter «Grundbuchamt» am 08.12.2026 keine
+Publikationen; ein Abgleich über veröffentlichte Handänderungen wie in Uri ist nicht möglich.
+
+Grundbuchamt des Kantons Glarus (ein Amt für den ganzen Kanton), Zwinglistrasse 6, 8750 Glarus,
+055 646 66 50, grundbuchamt@gl.ch
+Adresse verifiziert am 08.11.2026 auf gl.ch/verwaltung/volkswirtschaft-und-inneres/
+wirtschaft-und-arbeit/grundbuchamt.html/1037 (heute nicht erneut geprüft, gl.ch drosselt mit HTTP 429).
+
+Mailentwurf (nicht versendet)
+-----------------------------
+An: grundbuchamt@gl.ch
+Betreff: Eigentümerauskunft für 93 Grundstücke in Glarus
+
+Sehr geehrte Damen und Herren
+
+Wir analysieren die Geschäftslagen im Zentrum von Glarus (Hauptstrasse, Bahnhofstrasse,
+Rathausplatz, Spielhof, Zaunplatz) im Hinblick auf die Vermittlung von Ladenflächen.
+Gestützt auf Art. 970 Abs. 2 ZGB bitten wir Sie um Auskunft, wer als Eigentümerin oder
+Eigentümer der Grundstücke in der beiliegenden Liste eingetragen ist (93 Grundstücke,
+mit Grundstücknummer und E-GRID). Der Name der Eigentümerschaft genügt.
+
+Falls für diese Auskunft Gebühren anfallen, teilen Sie uns die Kosten bitte vorab mit.
+Gerne können Sie die Auskunft auch auf die Grundstücke mit Priorität 1 und 2 beschränken.
+
+Freundliche Grüsse
+
+Kaito Weingart
+KWI Capital AG
+kaito@kwicapital.ch
+
+Beilage: GL_Glarus_offen_2026-12-08.csv

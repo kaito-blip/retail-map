@@ -403,8 +403,8 @@
       "Bahnhofstrasse"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 05.11.26 (Geschäftsberichte, Fondsinventare, OGD; tools/register_abgleich.py): 1; Rest Anfrage Grundbuchamt GL (grundbuchamt@gl.ch, verifiziert 08.11.2026)",
+    "letzter_lauf": "2026-12-08",
+    "eigentuemer_quelle": "Eigentümer-Register 08.12.26 (Geschäftsberichte, Fondsinventare, OGD; tools/register_abgleich.py): 1; Rest Anfrage Grundbuchamt GL (grundbuchamt@gl.ch, verifiziert 08.11.2026), Liste tools/anfragen/GL_Glarus_offen_2026-12-08.csv; Amtsblatt GL ohne Handänderungen",
     "offen": "100"
   },
   {
