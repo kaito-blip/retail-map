@@ -1,0 +1,54 @@
+Herisau (AR), Stand 12.12.2026
+==============================
+
+Liste: AR_Herisau_offen_2026-12-12.csv (268 Adressen auf 243 Parzellen ohne Eigentümer).
+Priorität 1 = Oberdorfstrasse, Bahnhofstrasse und Platz mit Mieter (29),
+2 = übrige Adressen mit Mieter sowie Bahnhofstrasse und Platz ohne Mieter (40), 3 = Rest (199).
+Spalte Eigentuemer ist leer zum Eintragen; die fertige Liste in
+~/Downloads/Retail Map Anfragen/Antworten/ legen, der nächste Lauf liest sie ein.
+Hinweis: Der Nachtlauf hat keinen Zugriff auf ~/Downloads. Bitte Liste und Anleitung bei Bedarf
+nach ~/Downloads/Retail Map Anfragen/ kopieren. Sie ersetzen AR_Herisau.csv vom 08.11.2026
+(14 Adressen sind inzwischen erledigt: 12 Gemeindeliegenschaften, Kasernenstrasse 25, Poststrasse 37).
+
+Weg A: Einzelabfrage auf geoportal.ch (Kaito fragt selbst ab)
+-------------------------------------------------------------
+Spalte Link: Kartenausschnitt geoportal.ch/ktar/map/40 auf der Adresse (LV95 aus der OSM-Position
+umgerechnet, Muster aus geo.admin geoportal_url). Den Link habe ich nicht geöffnet, und ob
+geoportal.ch in AR den Eigentümer ohne Login zeigt, ist weiter ungeprüft (Quelle 2017).
+Nur einzelne Grundstücke abfragen, keine Serien (Art. 27 GBV). Ein Tageslimit ist nicht publiziert.
+
+Weg B: Anfrage beim Grundbuchamt Herisau (in AR führt jede Gemeinde ihr eigenes Grundbuch)
+-------------------------------------------------------------------------------------------
+Grundbuchamt Herisau, Poststrasse 15, 9102 Herisau, 071 354 55 41, Grundbuchamt@herisau.ar.ch
+Verifiziert am 08.11.2026 auf herisau.ch/departemente/18; heute nicht erneut geprüft.
+
+Mailentwurf (nicht versendet)
+-----------------------------
+An: Grundbuchamt@herisau.ar.ch
+Betreff: Eigentümerauskunft für 243 Grundstücke in Herisau
+
+Sehr geehrte Damen und Herren
+
+Wir analysieren die Geschäftslagen im Zentrum von Herisau (Oberdorfstrasse, Bahnhofstrasse,
+Poststrasse, Platz, Kasernenstrasse) im Hinblick auf die Vermittlung von Ladenflächen.
+Gestützt auf Art. 970 Abs. 2 ZGB bitten wir Sie um Auskunft, wer als Eigentümerin oder
+Eigentümer der Grundstücke in der beiliegenden Liste eingetragen ist (243 Grundstücke,
+mit Grundstücknummer und E-GRID). Der Name der Eigentümerschaft genügt.
+
+Falls für diese Auskunft Gebühren anfallen, teilen Sie uns die Kosten bitte vorab mit.
+Gerne können Sie die Auskunft auch auf die Grundstücke mit Priorität 1 und 2 beschränken.
+
+Freundliche Grüsse
+
+Kaito Weingart
+KWI Capital AG
+kaito@kwicapital.ch
+
+Beilage: AR_Herisau_offen_2026-12-12.csv
+
+Laufende Quelle: Handänderungen der Gemeinde
+--------------------------------------------
+Das Grundbuchamt Herisau veröffentlicht jeden Monat die Handänderungen (Veräusserer, Erwerber,
+GB-Nr., Adresse) als PDF unter herisau.ch > Aktuelles. Online steht nur der jeweils letzte Monat,
+ältere PDFs sind gelöscht und nicht im Web-Archiv. November 2026 ist eingetragen
+(Kasernenstrasse 25, Poststrasse 37). Lohnt sich, monatlich nachzusehen.

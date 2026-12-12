@@ -420,9 +420,9 @@
       "Kasernenstrasse"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register (tools/register_abgleich.py): 0 Treffer; Rest Anfrage Grundbuchamt Herisau (Grundbuchamt@herisau.ar.ch, verifiziert 08.11.2026) oder Einzelabfrage geoportal.ch (Eigentümeranzeige ungeprüft)",
-    "offen": "282"
+    "letzter_lauf": "2026-12-12",
+    "eigentuemer_quelle": "Gemeinde Herisau: Liegenschaftenverzeichnis 2013 und Rechenschaftsberichte 2024/2025 (12 Gemeindeliegenschaften); Handänderungen November 2026 des Grundbuchamts Herisau (2); Eigentümer-Register 0 Treffer; Rest Anfrage Grundbuchamt Herisau (Grundbuchamt@herisau.ar.ch, verifiziert 08.11.2026) oder Einzelabfrage geoportal.ch (Eigentümeranzeige ungeprüft)",
+    "offen": "268"
   },
   {
     "kanton": "AI",
