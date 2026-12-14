@@ -438,9 +438,9 @@
       "Postplatz"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register (tools/register_abgleich.py): 1 Treffer (Hauptgasse 11, UBS AST KIS); Rest Anfrage Grundbuch- und Erbschaftsamt AI (grundbuchamt@vd.ai.ch, verifiziert 08.11.2026) oder Einzelabfrage geoportal.ch (Eigentümeranzeige ungeprüft)",
-    "offen": "126"
+    "letzter_lauf": "2026-12-14",
+    "eigentuemer_quelle": "Publizierte Handänderungen Grundbuch- und Erbschaftsamt AI (ai.ch, Quartale 3/2016 bis 3/2026): 37 Adressen (14.12.2026); Eigentümer-Register: 1 Treffer (Hauptgasse 11, UBS AST KIS); Rest Anfrage Grundbuch- und Erbschaftsamt AI (grundbuchamt@vd.ai.ch, verifiziert 08.11.2026) oder Einzelabfrage geoportal.ch (Eigentümeranzeige ungeprüft), Liste tools/anfragen/AI_Appenzell_offen_2026-12-14.csv",
+    "offen": "89"
   },
   {
     "kanton": "JU",

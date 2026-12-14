@@ -1,0 +1,59 @@
+Appenzell (AI), Stand 14.12.2026
+================================
+
+Liste: AI_Appenzell_offen_2026-12-14.csv (89 Adressen auf 77 Parzellen ohne Eigentümer).
+Priorität 1 = Hauptgasse und Landsgemeindeplatz mit Mieter (24),
+2 = übrige Adressen mit Mieter sowie Hauptgasse und Landsgemeindeplatz ohne Mieter (37), 3 = Rest (28).
+Spalte Eigentuemer ist leer zum Eintragen; die fertige Liste in
+~/Downloads/Retail Map Anfragen/Antworten/ legen, der nächste Lauf liest sie ein.
+Hinweis: Der Nachtlauf hat keinen Zugriff auf ~/Downloads. Bitte Liste und Anleitung bei Bedarf
+nach ~/Downloads/Retail Map Anfragen/ kopieren. Sie ersetzen AI_Appenzell.csv vom 08.11.2026
+(37 Adressen sind inzwischen erledigt, aus den publizierten Handänderungen des Grundbuchamts AI).
+
+Weg A: Einzelabfrage auf geoportal.ch (Kaito fragt selbst ab)
+-------------------------------------------------------------
+Spalte Link: Kartenausschnitt geoportal.ch/ktai/map/40 auf der Adresse (LV95 aus der OSM- bzw.
+amtlichen Position umgerechnet, Muster aus geo.admin geoportal_url). Den Link habe ich nicht
+geöffnet, und ob geoportal.ch in AI den Eigentümer ohne Login zeigt, ist weiter ungeprüft.
+Nur einzelne Grundstücke abfragen, keine Serien (Art. 27 GBV). Ein Tageslimit ist nicht publiziert.
+
+Weg B: Anfrage beim Grundbuch- und Erbschaftsamt AI (ein Amt für den ganzen Kanton)
+----------------------------------------------------------------------------------
+Grundbuch- und Erbschaftsamt, Fachbereich Grundbuch, Marktgasse 2, 9050 Appenzell,
+071 788 94 31, grundbuchamt@vd.ai.ch
+Verifiziert am 08.11.2026 auf ai.ch (Seite Grundbuchauszug); heute nicht erneut geprüft.
+Ein Grundbuchauszug kostet dort Fr. 40.- pro Grundstück.
+
+Mailentwurf (nicht versendet)
+-----------------------------
+An: grundbuchamt@vd.ai.ch
+Betreff: Eigentümerauskunft für 77 Grundstücke in Appenzell
+
+Sehr geehrte Damen und Herren
+
+Wir analysieren die Geschäftslagen im Dorfkern von Appenzell (Hauptgasse, Marktgasse,
+Engelgasse, Poststrasse, Landsgemeindeplatz) im Hinblick auf die Vermittlung von Ladenflächen.
+Gestützt auf Art. 970 Abs. 2 ZGB bitten wir Sie um Auskunft, wer als Eigentümerin oder
+Eigentümer der Grundstücke in der beiliegenden Liste eingetragen ist (77 Grundstücke im
+Grundbuchkreis Appenzell, mit Grundstücknummer und E-GRID). Der Name der Eigentümerschaft genügt,
+ein Grundbuchauszug ist nicht nötig.
+
+Falls für diese Auskunft Gebühren anfallen, teilen Sie uns die Kosten bitte vorab mit.
+Gerne können Sie die Auskunft auch auf die Grundstücke mit Priorität 1 und 2 beschränken.
+
+Freundliche Grüsse
+
+Kaito Weingart
+KWI Capital AG
+kaito@kwicapital.ch
+
+Beilage: AI_Appenzell_offen_2026-12-14.csv
+
+Laufende Quelle: publizierte Handänderungen des Kantons
+-------------------------------------------------------
+Das Grundbuch- und Erbschaftsamt AI veröffentlicht jedes Quartal alle Handänderungen
+(Datum, Grundbuchkreis, Veräusserer, Erwerber, Parzellennummer, Objekt mit Strasse) als PDF:
+ai.ch > Themen > Planen und Bauen > Grundbuch/Notariat > Publizierte Handänderungen.
+Online sind alle Quartale ab 3. Quartal 2016 bis 3. Quartal 2026. Eingetragen ist alles bis
+3. Quartal 2026. Das 4. Quartal 2026 erscheint voraussichtlich im Januar 2027 und lohnt
+einen Blick. Parzellen, die seit Mitte 2016 nicht verkauft oder vererbt wurden, stehen dort nicht.
