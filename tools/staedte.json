@@ -455,9 +455,9 @@
       "Place de la Liberté"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register (tools/register_abgleich.py): 1; Rest offen, Anfrage Registre foncier JU vorbereitet (JU_Delémont.csv)",
-    "offen": "139"
+    "letzter_lauf": "2026-12-15",
+    "eigentuemer_quelle": "Dokumente der Stadt Delémont (Botschaften, Ratsprotokolle, Budget 2026), jura.ch: 24; Eigentümer-Register: 1; Rest offen, Anfrage Registre foncier JU vorbereitet (tools/anfragen/JU_Delémont_offen_2026-12-15.csv)",
+    "offen": "115"
   },
   {
     "kanton": "ZH",

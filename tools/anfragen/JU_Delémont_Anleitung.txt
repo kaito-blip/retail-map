@@ -1,0 +1,57 @@
+Delémont (JU), Stand 15.12.2026
+===============================
+
+Liste: JU_Delémont_offen_2026-12-15.csv (115 Adressen auf 107 Parzellen ohne Eigentümer).
+Priorität 1 = Avenue de la Gare und Rue du 23-Juin mit Mieter sowie Läden, die laut Stadt zu vermieten sind (12),
+2 = übrige Adressen dieser beiden Strassen, Place de la Liberté und übrige Adressen mit Mieter (57), 3 = Rest (46).
+Spalte Bemerkung: Vermutungen aus Baugesuchen und Ratsprotokollen, ungeprüft.
+Spalte Eigentuemer ist leer zum Eintragen; die fertige Liste in
+~/Downloads/Retail Map Anfragen/Antworten/ legen, der nächste Lauf liest sie ein.
+Hinweis: Der Nachtlauf hat keinen Zugriff auf ~/Downloads. Bitte Liste und Anleitung bei Bedarf
+nach ~/Downloads/Retail Map Anfragen/ kopieren. Sie ersetzen JU_Delémont.csv vom 08.11.2026.
+
+Vor dem Versand ans Amt die Spalten Prioritaet (falls nicht gewünscht), Mieter und Bemerkung aus der Kopie
+löschen: die Bemerkungen sind interne, ungeprüfte Vermutungen.
+
+Weg: Anfrage beim Registre foncier (ein Amt für den ganzen Kanton)
+------------------------------------------------------------------
+Registre foncier, Rue de la Justice 2, 2800 Delémont, 032 420 59 70, registre.foncier@jura.ch
+Verifiziert am 15.12.2026 auf jura.ch (DSJP, RFC, Registre foncier).
+Kosten laut Seite: Auszug CHF 21.-, je weiteres Grundstück CHF 10.50, plus CHF 3.- Auslagen.
+Als Auszüge gerechnet wären das ohne Auslagen rund CHF 1134 für alle 107 Parzellen,
+CHF 704 für Priorität 1 und 2 (66 Parzellen), CHF 136 nur für Priorität 1 (12 Parzellen).
+Ob die reine Namensauskunft günstiger ist, fragt die Mail vorab.
+Das Geoportal geo.jura.ch verweist auf einen gesicherten, beschränkten Zugang. Ob dort Namen
+erscheinen, ist ungeprüft, ein Direktlink pro Parzelle ist nicht dokumentiert.
+
+Mailentwurf (nicht versendet)
+-----------------------------
+An: registre.foncier@jura.ch
+Objet: Renseignement sur les propriétaires de 107 immeubles à Delémont
+
+Madame, Monsieur,
+
+Nous analysons les emplacements commerciaux du centre de Delémont (avenue de la Gare, rue du
+23-Juin, rue de l'Hôpital, rue des Moulins, place de la Liberté) en vue de la location de
+surfaces de vente. En vertu de l'art. 970 al. 2 CC, nous vous prions de nous indiquer le nom
+des propriétaires des immeubles figurant dans la liste ci-jointe (107 immeubles du ban de
+Delémont, avec numéro de parcelle et E-GRID). Le nom du propriétaire nous suffit, un extrait
+complet du registre foncier n'est pas nécessaire.
+
+Si ce renseignement est soumis à un émolument, nous vous remercions de nous en communiquer le
+montant au préalable. Au besoin, la demande peut être limitée aux immeubles de priorité 1 et 2.
+
+Nous vous remercions d'avance et vous adressons, Madame, Monsieur, nos salutations distinguées.
+
+Kaito Weingart
+KWI Capital AG
+kaito@kwicapital.ch
+
+Annexe : JU_Delémont_offen_2026-12-15.csv
+
+Laufende Quellen für den nächsten Lauf
+--------------------------------------
+Journal officiel du Jura (rsju.jura.ch, Jahresseiten, PDF): Baugesuche mit Parzelle und Requérant.
+In der Stichwortsuche keine publizierten Handänderungen gefunden. Protokolle und Botschaften des
+Conseil de Ville (delemont.ch): nennen kommunale Liegenschaften mit Parzellennummer.
+Liste der freien Lokale (delemont.ch, Promotion économique, surfaces_libres.pdf).
