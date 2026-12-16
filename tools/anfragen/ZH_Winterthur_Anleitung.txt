@@ -1,0 +1,51 @@
+Eigentümerauskunft Winterthur, Stand 16.12.2026
+===============================================
+
+Liste: ZH_Winterthur.csv (gleicher Inhalt im Repo: tools/anfragen/ZH_Winterthur_offen_2026-12-16.csv)
+Eine Zeile pro Parzelle: 162 Parzellen für 188 offene Adressen.
+Prio 1 = Marktgasse/Untertor mit Mieter sowie bekannte Brands (66), Prio 2 = übrige Läden und Marktgasse/Untertor ohne Mieter (67), Prio 3 = ohne Laden (29).
+Spalte Bemerkung = vermutlicher Eigentümer, ungeprüft. Spalte Eigentuemer = leer, zum Eintragen.
+Ersetzt die Liste vom 08.11.2026 (198 Parzellen, darin war nichts eingetragen).
+
+Weg 1: Online-Einzelabfrage (selbst, von Hand)
+-----------------------------------------------
+Portal: Öffentliches Grundbuch Kanton Zürich, Direktlink je Parzelle in der Spalte Link
+https://portal.objektwesen.zh.ch/aks/detail?egrid=<E-GRID>&bfsNr=230   (230 = Stadt Winterthur)
+Der Aufbau ist von den Zürcher Links (bfsNr 261) übernommen und für Winterthur nicht getestet, weil keine Abfrage abgesendet wurde.
+Falls er nicht geht: https://maps.zh.ch/?topic=DLGOWfarbigZH öffnen, Parzelle suchen und anklicken.
+
+- Limit: höchstens 5 Abfragen pro Tag und Person (zeitweise 2), gemeinsam mit den Abfragen für Zürich, Uster und Wädenswil. Bei «exceeded» aufhören.
+- Beim ersten Mal Handynummer und SMS-Code, teils Captcha. Nur Einzelabfragen, Serienabfragen sind verboten (Art. 27 GBV).
+- Kaito fragt die Adressen selbst einzeln ab, zuerst Prio 1.
+- Namen in die Spalte Eigentuemer eintragen und die Datei nach «Retail Map Anfragen/Antworten/» legen.
+
+Weg 2: Schriftliche Anfrage ans Notariat (Mail-Entwurf, NICHT versendet)
+------------------------------------------------------------------------
+Empfohlen: 162 Parzellen bei 5 pro Tag wären über 30 Tage, und laut Kanton laufen Massenabfragen über das Notariat.
+Vor dem Versand die Spalten Prioritaet, Mieter, Bemerkung und Link löschen.
+
+Empfänger: Notariat, Grundbuch- und Konkursamt Winterthur-Altstadt
+Stadthausstrasse 12, 8400 Winterthur (Briefadresse: Postfach, 8401 Winterthur), Tel. 052 687 26 66
+winterthur-altstadt@notariate-zh.ch
+Verifiziert am 08.11.2026 auf https://www.notariate-zh.ch/de/ihr-notariat/winterthur-altstadt (am 16.12.2026 nicht erneut geprüft).
+
+Betreff: Eigentümerauskunft nach Art. 970 Abs. 2 ZGB, Liegenschaften Altstadt Winterthur
+
+Sehr geehrte Damen und Herren
+
+Wir bitten Sie um Auskunft über die Eigentümer der 162 Grundstücke in der beiliegenden Liste
+(Adresse, Parzellennummer und E-GRID je Grundstück), gestützt auf Art. 970 Abs. 2 ZGB.
+Es handelt sich um Liegenschaften an der Marktgasse, am Untertor, am Obertor,
+an der Steinberggasse und an der Stadthausstrasse.
+
+Uns genügt der Name der Eigentümerschaft, ein beglaubigter Auszug ist nicht nötig.
+Können Sie uns vorab mitteilen, welche Kosten für diese Auskunft anfallen?
+Falls ein anderes Amt für einzelne Parzellen zuständig ist, sind wir für einen Hinweis dankbar.
+
+Besten Dank und freundliche Grüsse
+
+Kaito Weingart
+KWI Capital AG
+kaito@kwicapital.ch
+
+Beilage: ZH_Winterthur.csv

@@ -472,9 +472,9 @@
       "Stadthausstrasse"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 08.11.26 (Geschäftsberichte, Fondsinventare; tools/register_abgleich.py): 20; Rest Anfrageliste ZH_Winterthur.csv (GIS-Browser ZH 5/Tag oder Notariat Winterthur-Altstadt)",
-    "offen": "238"
+    "letzter_lauf": "2026-12-16",
+    "eigentuemer_quelle": "Portfolio SKKG/Terresta: 21, Beschlüsse und Dokumente der Stadt Winterthur: 22, Register (Fonds, Anlagestiftungen, PSP, Zuger PK) und Einzelquellen (Profond, Casinotheater): 27 inkl. gleiche Parzelle (Stand 16.12.2026); Rest Anfrageliste tools/anfragen/ZH_Winterthur_offen_2026-12-16.csv (Direktlinks objektwesen.zh.ch 5/Tag oder Notariat Winterthur-Altstadt)",
+    "offen": "188"
   },
   {
     "kanton": "GE",
