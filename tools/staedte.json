@@ -489,9 +489,9 @@
       "Rue Jacques-Dalphin"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 05.11.26 (Geschäftsberichte, Fondsinventare, OGD; tools/register_abgleich.py): 3; Rest: Einzelabfrage ge.ch/terextraitfoncier mit Direktlinks (commune=8), Anfrageliste GE_Carouge.csv",
-    "offen": "231"
+    "letzter_lauf": "2026-12-18",
+    "eigentuemer_quelle": "Eigentümer-Register (tools/register_abgleich.py): 3; SITG PROPRI_PUBLIQUE per EGRID-Abgleich: 1 (Rue Ancienne 37a, 18.12.2026); Rest: Einzelabfrage ge.ch/terextraitfoncier mit Direktlinks (commune=8), Anfrageliste GE_Carouge.csv",
+    "offen": "230"
   },
   {
     "kanton": "BE",
