@@ -55,6 +55,8 @@ Testabfragen: Eine Eigentümerabfrage per curl kam in keinem Kanton zustande, we
 
 - **SG, Rapperswil-Jona, Handänderungen:** Die Stadt publiziert jeden Monat die Handänderungen als PDF. Artikelliste: rapperswil-jona.gemeindefenster.ch/amtliche-publikationen?page=N (Ausgaben ab März 2025, 21 Monate bis November 2026) [V 26.12.2026]. Die PDFs liegen auf publikationen.sg.ch/fileadmin/ekab/pdf/JJJJ/MM/…; der Host war am 26.12.2026 nicht erreichbar, der Inhalt ist darum ungeprüft. Bauanzeigen dort nennen Gesuchsteller und Grundstück (z.B. 115R), aber keinen Eigentümer. Vermutlich gibt es solche Seiten auch für andere SG-Gemeinden (ungeprüft).
 
+- **TI, Locarno:** Das Grundbuchamt ist erneut auf www4.ti.ch geprüft [V 27.12.2026]. MM 50 der Stadt (Variante Beni culturali) ordnet geschützten Häusern Adresse und Mappale zu, aber keinen Eigentümer. locarno.ch sperrt `/files/` in robots.txt, die PDFs darum nicht automatisiert laden. Eigentümer grosser Häuser nennen am ehesten cdt.ch und laregione.ch.
+
 ## Quellen (Auswahl)
 
 zh.ch/de/planen-bauen/geoinformation/kataster/grundbuch.html; law.ch (ZH 5 Abfragen, Anonymisierung); sz.ch Daten und Dienste; zg.ch/de/planen-bauen/grundbuch/eigentuemerauskunft; keycloak.fr.ch/rfpublic/; baselland.ch Eigentumsauskunft; sif.admin.ch Tabelle Zugang Grundbuchdaten; bj.admin.ch Liste Grundbuchbehörden; ratsinfo.sg.ch Interpellation 2017; gr.ch Vorstoss Derungs 2019; suedostschweiz.ch 16.06.2021; ag.ch Das Grundbuch; vd.ch consultation du registre foncier; vs.ch/web/srf/consultation-en-ligne-du-registre-foncier; sitn.ne.ch/help/faq; jura.ch Registre foncier; www4.ti.ch RF Lugano und SIFTI-web; so.ch Eigentümerauskunft; neho.ch Grundbuchamt-Blogs (nur Drittquelle).
