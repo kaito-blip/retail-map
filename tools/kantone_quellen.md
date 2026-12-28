@@ -57,6 +57,8 @@ Testabfragen: Eine Eigentümerabfrage per curl kam in keinem Kanton zustande, we
 
 - **TI, Locarno:** Das Grundbuchamt ist erneut auf www4.ti.ch geprüft [V 27.12.2026]. MM 50 der Stadt (Variante Beni culturali) ordnet geschützten Häusern Adresse und Mappale zu, aber keinen Eigentümer. locarno.ch sperrt `/files/` in robots.txt, die PDFs darum nicht automatisiert laden. Eigentümer grosser Häuser nennen am ehesten cdt.ch und laregione.ch.
 
+- **ZG, Baar:** Die Jahresrechnung der Gemeinde listet alle Grundstücke des Finanzvermögens mit GS-Nummer (Rechnung 2025, S. 33, baar.ch/_doc/6917962) [V 28.12.2026]. Vorlagen und Protokolle der Gemeindeversammlung (baar.ch/sitzung) und die Akten zu Bebauungsplänen (baar.ch/aktuelleplanungen) nennen teils private Grundeigentümer je GS. Andere Zuger Gemeinden haben vermutlich ähnliche Listen (ungeprüft).
+
 ## Quellen (Auswahl)
 
 zh.ch/de/planen-bauen/geoinformation/kataster/grundbuch.html; law.ch (ZH 5 Abfragen, Anonymisierung); sz.ch Daten und Dienste; zg.ch/de/planen-bauen/grundbuch/eigentuemerauskunft; keycloak.fr.ch/rfpublic/; baselland.ch Eigentumsauskunft; sif.admin.ch Tabelle Zugang Grundbuchdaten; bj.admin.ch Liste Grundbuchbehörden; ratsinfo.sg.ch Interpellation 2017; gr.ch Vorstoss Derungs 2019; suedostschweiz.ch 16.06.2021; ag.ch Das Grundbuch; vd.ch consultation du registre foncier; vs.ch/web/srf/consultation-en-ligne-du-registre-foncier; sitn.ne.ch/help/faq; jura.ch Registre foncier; www4.ti.ch RF Lugano und SIFTI-web; so.ch Eigentümerauskunft; neho.ch Grundbuchamt-Blogs (nur Drittquelle).

@@ -579,9 +579,9 @@
       "Oberdorfstrasse"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 08.11.26 (tools/register_abgleich.py): Helvetica Swiss Commercial Fund, Oberdorf Center (Oberdorfstrasse 2/6/8a-d, Stockwerkeigentum, Halbjahresbericht 30.06.2026); Rest: ZugMap (Einzelauskunft) oder verbindliche Eigentümerliste Grundbuch Zug (ab CHF 45)",
-    "offen": "130"
+    "letzter_lauf": "2026-12-28",
+    "eigentuemer_quelle": "Eigentümer-Register 08.11.26 (tools/register_abgleich.py): Helvetica Swiss Commercial Fund, Oberdorf Center (Oberdorfstrasse 2/6/8a-d, Stockwerkeigentum, Halbjahresbericht 30.06.2026); Rest: ZugMap (Einzelauskunft) oder verbindliche Eigentümerliste Grundbuch Zug (ab CHF 45); Folgelauf 28.12.26: Rechnung 2025 der Gemeinde Baar (Grundstücke Finanzvermögen mit GS-Nr.), Testplanung Bahnhofareal (Migros-Pensionskasse), Bebauungsplan Marktgasse–Rigistrasse, Bürgergemeinde Baar, Gysi-Betimag, Alfred Müller AG",
+    "offen": "108"
   },
   {
     "kanton": "AG",
