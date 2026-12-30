@@ -602,9 +602,9 @@
       "Bahnhofplatz"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 08.11.26 (Fondsinventare UBS Interswiss/1a Immo PK, UBS AST 4, SPA, Swiss Life REF, Assetimmo, Pensimo, OGD SBB; tools/register_abgleich.py): 16; Rest: Geoportal AG (SMS-Konto, 10/Tag) oder Grundbuchamt Baden gbabaden@ag.ch (Anfrageliste AG_Baden.csv)",
-    "offen": "147"
+    "letzter_lauf": "2026-12-30",
+    "eigentuemer_quelle": "Eigentümer-Register 08.11.26 (Fondsinventare UBS Interswiss/1a Immo PK, UBS AST 4, SPA, Swiss Life REF, Assetimmo, Pensimo, OGD SBB; tools/register_abgleich.py): 16; Folgelauf 30.12.26: 14 (Stadt Baden: Logistikkonzept Innenstadt, Gesamtrechnung 2021, Baugesuch; Genossenschaft Trudelhaus; Presse; Zefix); Rest: Geoportal AG (SMS-Konto, 10/Tag) oder Grundbuchamt Baden gbabaden@ag.ch (Anfrageliste AG_Baden_offen_2026-12-30.csv)",
+    "offen": "133"
   },
   {
     "kanton": "SO",

@@ -57,6 +57,7 @@ Testabfragen: Eine Eigentümerabfrage per curl kam in keinem Kanton zustande, we
 
 - **TI, Locarno:** Das Grundbuchamt ist erneut auf www4.ti.ch geprüft [V 27.12.2026]. MM 50 der Stadt (Variante Beni culturali) ordnet geschützten Häusern Adresse und Mappale zu, aber keinen Eigentümer. locarno.ch sperrt `/files/` in robots.txt, die PDFs darum nicht automatisiert laden. Eigentümer grosser Häuser nennen am ehesten cdt.ch und laregione.ch.
 
+- **AG, Baden:** Grundbuchamt Baden, Bahnhofstrasse 40, 5400 Baden, 056 200 09 40, gbabaden@ag.ch [V 30.12.2026, ag.ch …/zustaendiges-grundbuchamt/baden]. Laufende Baugesuche auf baden.ch/baupublikationen enthalten das Baugesuchsformular mit dem Feld «Grundeigentümer», nur während der Auflagefrist [V 30.12.2026]. Das Logistikkonzept Innenstadt (baden.ch/_doc/7195540) nennt Bauherrschaften je Adresse. Die Gesamtrechnung 2025 enthält keine Liste der Liegenschaften nach Adresse. Alte Links baden.ch/public/upload/… liefern 404.
 - **ZG, Baar:** Die Jahresrechnung der Gemeinde listet alle Grundstücke des Finanzvermögens mit GS-Nummer (Rechnung 2025, S. 33, baar.ch/_doc/6917962) [V 28.12.2026]. Vorlagen und Protokolle der Gemeindeversammlung (baar.ch/sitzung) und die Akten zu Bebauungsplänen (baar.ch/aktuelleplanungen) nennen teils private Grundeigentümer je GS. Andere Zuger Gemeinden haben vermutlich ähnliche Listen (ungeprüft).
 
 ## Quellen (Auswahl)
