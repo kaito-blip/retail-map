@@ -619,9 +619,9 @@
       "Marktgasse"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "Eigentümer-Register 05.11.26 (Ecoreal SCO+, Raiffeisen Futura Immo; tools/register_abgleich.py): 5; Rest: Online-Eigentümerabfrage geo.so.ch/map/grundstuecksinformation (gratis, einzeln durch Kaito) oder Grundbuchamt Olten-Gösgen gb.og@fd.so.ch (Anfrageliste SO_Olten.csv)",
-    "offen": "152"
+    "letzter_lauf": "2026-12-31",
+    "eigentuemer_quelle": "Jahresrechnung 2025 der Stadt (Liegenschaftsverzeichnis mit GB-Nr. und Baurechten), Stadtratsbeschlüsse olten.ch, RRB, Amtsblatt SO, Eigentümer-Register, Zefix; Rest: Online-Eigentümerabfrage geo.so.ch/map/grundstuecksinformation (gratis, einzeln durch Kaito) oder Grundbuchamt Olten-Gösgen gb.og@fd.so.ch (Anfrageliste SO_Olten_offen_2026-12-31.csv)",
+    "offen": "133"
   },
   {
     "kanton": "FR",
