@@ -638,9 +638,9 @@
       "Rue du Marché"
     ],
     "strassen_ok": true,
-    "letzter_lauf": "2026-11-08",
-    "eigentuemer_quelle": "RFpublic keycloak.fr.ch/rfpublic (Kaito einzeln, gratis, ohne Login; kein Direktlink) oder RF Gruyère rfgruyere@fr.ch; Eigentümer-Register (Geschäftsberichte, Fondsinventare, OGD; tools/register_abgleich.py) 08.11.26: 4 an den High Streets",
-    "offen": "153"
+    "letzter_lauf": "2027-01-01",
+    "eigentuemer_quelle": "Comptes 2025 der Ville de Bulle (Annexe F mit Art. RF), Botschaften Conseil général bulle.ch, Eigentümer-Register (FIR), Groupe Grisoni (AXA), Zefix; Rest: RFpublic keycloak.fr.ch/rfpublic (Kaito einzeln, gratis, ohne Login; kein Direktlink) oder RF Gruyère rfgruyere@fr.ch (Anfrageliste FR_Bulle_offen_2027-01-01.csv)",
+    "offen": "142"
   },
   {
     "kanton": "NE",
